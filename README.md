@@ -38,6 +38,9 @@ nds-sdn and nds-dan packages should be installed.
 
 ## Usage
 
+NI5763 board naming, per-IOC templates/substitutions and DAN configuration:
+[NI5763 instances](b-55B2VNC/src/main/epics/NI5763_INSTANCES.md).
+
 To run the basic IOC, navigate to the project directory:
 ```bash
 mvn run -Dioc=iocD1-I2-PCF0CORE 

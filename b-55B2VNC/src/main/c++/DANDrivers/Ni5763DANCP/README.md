@@ -38,7 +38,7 @@ Add the following to your `userPreDriverConf.cmd`:
 ndsLoadDriver $(PWD)/../c++/DANDrivers/Ni5763DANCP/lib/libnds-dan-ni5763.so
 ndsCreateDevice(Ni5763DANCP, DAN-Ni5763, "INIT=YES")
 
-nds subscribe DAN-Ni5763-buffer B-8-DataAcquisitionNode_FissCh-Data
+nds subscribe DAN-Ni5763-buffer DAQ_NI5763-1-DataAcquisitionNode_FissCh-Data
 ```
 
 ### Device Initialization
@@ -55,7 +55,7 @@ ndsCreateDevice(Ni5763DANCP, DAN-Ni5763, "INIT=YES")
 It is mandatory to add NDS PV from which the data will be copied
 
 ```bash
-nds subscribe DAN-Ni5763-buffer B-8-DataAcquisitionNode_FissCh-Data
+nds subscribe DAN-Ni5763-buffer DAQ_NI5763-1-DataAcquisitionNode_FissCh-Data
 ```
 
 ## Driver Structure (Nodes and Process Variables)

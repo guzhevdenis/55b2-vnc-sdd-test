@@ -244,7 +244,7 @@ $(trace_0_y_pv_value)</tooltip>
         <trace_0_x_pv></trace_0_x_pv>
         <trace_0_x_pv_value />
         <trace_0_y_axis_index>1</trace_0_y_axis_index>
-        <trace_0_y_pv>D1-I2-HWCF:B-8-FluctCountRate_Hz</trace_0_y_pv>
+        <trace_0_y_pv>D1-I2-HWCF:DAQ_NI5763-1-FluctCountRate_Hz</trace_0_y_pv>
         <trace_0_y_pv_value />
         <trace_count>1</trace_count>
         <transparent>true</transparent>
@@ -331,7 +331,7 @@ $(trace_0_y_pv_value)</tooltip>
         <page_increment>10.0</page_increment>
         <precision>3</precision>
         <precision_from_pv>false</precision_from_pv>
-        <pv_name>D1-I2-HWCF:B-8-CalibrationCoefficient</pv_name>
+        <pv_name>D1-I2-HWCF:DAQ_NI5763-1-CalibrationCoefficient</pv_name>
         <pv_value />
         <rules />
         <scale_options>
@@ -505,7 +505,7 @@ $(trace_0_y_pv_value)</tooltip>
         <trace_0_x_pv></trace_0_x_pv>
         <trace_0_x_pv_value />
         <trace_0_y_axis_index>1</trace_0_y_axis_index>
-        <trace_0_y_pv>D1-I2-HWCF:B-8-SingleRateData</trace_0_y_pv>
+        <trace_0_y_pv>D1-I2-HWCF:DAQ_NI5763-1-SingleRateData</trace_0_y_pv>
         <trace_0_y_pv_value />
         <trace_1_anti_alias>true</trace_1_anti_alias>
         <trace_1_buffer_size>320</trace_1_buffer_size>
@@ -526,7 +526,7 @@ $(trace_0_y_pv_value)</tooltip>
         <trace_1_x_pv></trace_1_x_pv>
         <trace_1_x_pv_value />
         <trace_1_y_axis_index>1</trace_1_y_axis_index>
-        <trace_1_y_pv>D1-I2-HWCF:B-8-TotalRateData</trace_1_y_pv>
+        <trace_1_y_pv>D1-I2-HWCF:DAQ_NI5763-1-TotalRateData</trace_1_y_pv>
         <trace_1_y_pv_value />
         <trace_count>2</trace_count>
         <transparent>true</transparent>
@@ -776,7 +776,7 @@ $(trace_0_y_pv_value)</tooltip>
           <page_increment>10.0</page_increment>
           <precision>3</precision>
           <precision_from_pv>false</precision_from_pv>
-          <pv_name>D1-I2-HWCF:B-8-Threshold</pv_name>
+          <pv_name>D1-I2-HWCF:DAQ_NI5763-1-Threshold</pv_name>
           <pv_value />
           <rules />
           <scale_options>
@@ -831,7 +831,7 @@ $(pv_value)</tooltip>
           <page_increment>10.0</page_increment>
           <precision>3</precision>
           <precision_from_pv>true</precision_from_pv>
-          <pv_name>D1-I2-HWCF:B-8-SinglePulseMax</pv_name>
+          <pv_name>D1-I2-HWCF:DAQ_NI5763-1-SinglePulseMax</pv_name>
           <pv_value />
           <rules />
           <scale_options>
@@ -886,7 +886,7 @@ $(pv_value)</tooltip>
           <page_increment>10.0</page_increment>
           <precision>3</precision>
           <precision_from_pv>true</precision_from_pv>
-          <pv_name>D1-I2-HWCF:B-8-SinglePulseMin</pv_name>
+          <pv_name>D1-I2-HWCF:DAQ_NI5763-1-SinglePulseMin</pv_name>
           <pv_value />
           <rules />
           <scale_options>
@@ -941,7 +941,7 @@ $(pv_value)</tooltip>
           <page_increment>10.0</page_increment>
           <precision>3</precision>
           <precision_from_pv>true</precision_from_pv>
-          <pv_name>D1-I2-HWCF:B-8-TotalPulseMin</pv_name>
+          <pv_name>D1-I2-HWCF:DAQ_NI5763-1-TotalPulseMin</pv_name>
           <pv_value />
           <rules />
           <scale_options>
@@ -1237,7 +1237,7 @@ $(pv_value)</tooltip>
           <name>Text Update Template</name>
           <precision>0</precision>
           <precision_from_pv>true</precision_from_pv>
-          <pv_name>D1-I2-HWCF:B-8-SinglePules</pv_name>
+          <pv_name>D1-I2-HWCF:DAQ_NI5763-1-SinglePules</pv_name>
           <pv_value />
           <rotation_angle>0.0</rotation_angle>
           <rules />
@@ -1289,7 +1289,7 @@ $(pv_value)</tooltip>
           <name>Text Update Template_1</name>
           <precision>3</precision>
           <precision_from_pv>false</precision_from_pv>
-          <pv_name>D1-I2-HWCF:B-8-SingleRate</pv_name>
+          <pv_name>D1-I2-HWCF:DAQ_NI5763-1-SingleRate</pv_name>
           <pv_value />
           <rotation_angle>0.0</rotation_angle>
           <rules />
@@ -1341,7 +1341,7 @@ $(pv_value)</tooltip>
           <name>Text Update Template</name>
           <precision>0</precision>
           <precision_from_pv>true</precision_from_pv>
-          <pv_name>D1-I2-HWCF:B-8-TotalPulses</pv_name>
+          <pv_name>D1-I2-HWCF:DAQ_NI5763-1-TotalPulses</pv_name>
           <pv_value />
           <rotation_angle>0.0</rotation_angle>
           <rules />
@@ -1393,7 +1393,7 @@ $(pv_value)</tooltip>
           <name>Text Update Template_3</name>
           <precision>3</precision>
           <precision_from_pv>false</precision_from_pv>
-          <pv_name>D1-I2-HWCF:B-8-TotalRate</pv_name>
+          <pv_name>D1-I2-HWCF:DAQ_NI5763-1-TotalRate</pv_name>
           <pv_value />
           <rotation_angle>0.0</rotation_angle>
           <rules />
@@ -1565,21 +1565,21 @@ $(pv_value)</tooltip>
       <widget typeId="org.csstudio.opibuilder.widgets.MenuButton" version="1.0.0">
         <actions hook="false" hook_all="false">
           <action type="WRITE_PV">
-            <pv_name>D1-I2-HWCF:B-8-StateMachine-setState</pv_name>
+            <pv_name>D1-I2-HWCF:DAQ_NI5763-1-StateMachine-setState</pv_name>
             <value>1</value>
             <timeout>1</timeout>
             <confirm_message></confirm_message>
             <description>OFF</description>
           </action>
           <action type="WRITE_PV">
-            <pv_name>D1-I2-HWCF:B-8-StateMachine-setState</pv_name>
+            <pv_name>D1-I2-HWCF:DAQ_NI5763-1-StateMachine-setState</pv_name>
             <value>4</value>
             <timeout>1</timeout>
             <confirm_message></confirm_message>
             <description>ON</description>
           </action>
           <action type="WRITE_PV">
-            <pv_name>D1-I2-HWCF:B-8-StateMachine-setState</pv_name>
+            <pv_name>D1-I2-HWCF:DAQ_NI5763-1-StateMachine-setState</pv_name>
             <value>7</value>
             <timeout>1</timeout>
             <confirm_message></confirm_message>
@@ -1609,7 +1609,7 @@ $(pv_value)</tooltip>
         <height>33</height>
         <label>Menu</label>
         <name>Menu Button Template</name>
-        <pv_name>D1-I2-HWCF:B-8-StateMachine-setState</pv_name>
+        <pv_name>D1-I2-HWCF:DAQ_NI5763-1-StateMachine-setState</pv_name>
         <pv_value />
         <rules />
         <scale_options>
@@ -1698,7 +1698,7 @@ $(pv_value)</tooltip>
         <name>Text Update Template</name>
         <precision>0</precision>
         <precision_from_pv>true</precision_from_pv>
-        <pv_name>D1-I2-HWCF:B-8-StateMachine-getState</pv_name>
+        <pv_name>D1-I2-HWCF:DAQ_NI5763-1-StateMachine-getState</pv_name>
         <pv_value />
         <rotation_angle>0.0</rotation_angle>
         <rules />
@@ -1791,7 +1791,7 @@ $(pv_value)</tooltip>
         <name>Text Update Template_1</name>
         <precision>0</precision>
         <precision_from_pv>true</precision_from_pv>
-        <pv_name>D1-I2-HWCF:B-8-Status</pv_name>
+        <pv_name>D1-I2-HWCF:DAQ_NI5763-1-Status</pv_name>
         <pv_value />
         <rotation_angle>0.0</rotation_angle>
         <rules />
@@ -1895,7 +1895,7 @@ $(pv_value)</tooltip>
         <on_state>1</on_state>
         <password></password>
         <push_action_index>0</push_action_index>
-        <pv_name>D1-I2-HWCF:B-8-EnableDAQ</pv_name>
+        <pv_name>D1-I2-HWCF:DAQ_NI5763-1-EnableDAQ</pv_name>
         <pv_value />
         <released_action_index>0</released_action_index>
         <rules />
@@ -1998,7 +1998,7 @@ $(pv_value)</tooltip>
           <color name="IO Normal Level Alarm" red="0" green="255" blue="0" />
         </on_color>
         <on_label>ON</on_label>
-        <pv_name>D1-I2-HWCF:B-8-DAQ_On</pv_name>
+        <pv_name>D1-I2-HWCF:DAQ_NI5763-1-DAQ_On</pv_name>
         <pv_value />
         <rules>
           <rule name="Alarm LED ON State Color" prop_id="on_color" out_exp="false">
@@ -2129,7 +2129,7 @@ $(pv_value)</tooltip>
           <color name="IO Normal Level Alarm" red="0" green="255" blue="0" />
         </on_color>
         <on_label>ON</on_label>
-        <pv_name>D1-I2-HWCF:B-8-Clk100PLL_Unlocked</pv_name>
+        <pv_name>D1-I2-HWCF:DAQ_NI5763-1-Clk100PLL_Unlocked</pv_name>
         <pv_value />
         <rules>
           <rule name="Alarm LED ON State Color" prop_id="on_color" out_exp="false">
@@ -2260,7 +2260,7 @@ $(pv_value)</tooltip>
           <color name="IO Normal Level Alarm" red="0" green="255" blue="0" />
         </on_color>
         <on_label>ON</on_label>
-        <pv_name>D1-I2-HWCF:B-8-EEPROMPowerEnabled</pv_name>
+        <pv_name>D1-I2-HWCF:DAQ_NI5763-1-EEPROMPowerEnabled</pv_name>
         <pv_value />
         <rules>
           <rule name="Alarm LED ON State Color" prop_id="on_color" out_exp="false">
@@ -2391,7 +2391,7 @@ $(pv_value)</tooltip>
           <color name="IO Normal Level Alarm" red="0" green="255" blue="0" />
         </on_color>
         <on_label>ON</on_label>
-        <pv_name>D1-I2-HWCF:B-8-IOEnabled</pv_name>
+        <pv_name>D1-I2-HWCF:DAQ_NI5763-1-IOEnabled</pv_name>
         <pv_value />
         <rules>
           <rule name="Alarm LED ON State Color" prop_id="on_color" out_exp="false">
@@ -2522,7 +2522,7 @@ $(pv_value)</tooltip>
           <color name="IO Normal Level Alarm" red="0" green="255" blue="0" />
         </on_color>
         <on_label>ON</on_label>
-        <pv_name>D1-I2-HWCF:B-8-PowerEnabled</pv_name>
+        <pv_name>D1-I2-HWCF:DAQ_NI5763-1-PowerEnabled</pv_name>
         <pv_value />
         <rules>
           <rule name="Alarm LED ON State Color" prop_id="on_color" out_exp="false">
@@ -2653,7 +2653,7 @@ $(pv_value)</tooltip>
           <color name="IO Normal Level Alarm" red="0" green="255" blue="0" />
         </on_color>
         <on_label>ON</on_label>
-        <pv_name>D1-I2-HWCF:B-8-PowerGood</pv_name>
+        <pv_name>D1-I2-HWCF:DAQ_NI5763-1-PowerGood</pv_name>
         <pv_value />
         <rules>
           <rule name="Alarm LED ON State Color" prop_id="on_color" out_exp="false">
@@ -2784,7 +2784,7 @@ $(pv_value)</tooltip>
           <color name="IO Normal Level Alarm" red="0" green="255" blue="0" />
         </on_color>
         <on_label>ON</on_label>
-        <pv_name>D1-I2-HWCF:B-8-Present</pv_name>
+        <pv_name>D1-I2-HWCF:DAQ_NI5763-1-Present</pv_name>
         <pv_value />
         <rules>
           <rule name="Alarm LED ON State Color" prop_id="on_color" out_exp="false">
@@ -2915,7 +2915,7 @@ $(pv_value)</tooltip>
           <color name="IO Normal Level Alarm" red="0" green="255" blue="0" />
         </on_color>
         <on_label>ON</on_label>
-        <pv_name>D1-I2-HWCF:B-8-InitializationDone</pv_name>
+        <pv_name>D1-I2-HWCF:DAQ_NI5763-1-InitializationDone</pv_name>
         <pv_value />
         <rules>
           <rule name="Alarm LED ON State Color" prop_id="on_color" out_exp="false">
@@ -3036,7 +3036,7 @@ $(pv_value)</tooltip>
         <name>Text Update Template_2</name>
         <precision>2</precision>
         <precision_from_pv>false</precision_from_pv>
-        <pv_name>D1-I2-HWCF:B-8-Power3_3V</pv_name>
+        <pv_name>D1-I2-HWCF:DAQ_NI5763-1-Power3_3V</pv_name>
         <pv_value />
         <rotation_angle>0.0</rotation_angle>
         <rules />
@@ -3150,7 +3150,7 @@ $(pv_value)</tooltip>
         <password_input>false</password_input>
         <precision>0</precision>
         <precision_from_pv>true</precision_from_pv>
-        <pv_name>D1-I2-HWCF:B-8-ConfigFIFO_Depth</pv_name>
+        <pv_name>D1-I2-HWCF:DAQ_NI5763-1-ConfigFIFO_Depth</pv_name>
         <pv_value />
         <read_only>false</read_only>
         <rotation_angle>0.0</rotation_angle>
@@ -3288,7 +3288,7 @@ $(pv_value)</tooltip>
         <name>Text Update Template_3</name>
         <precision>2</precision>
         <precision_from_pv>false</precision_from_pv>
-        <pv_name>D1-I2-HWCF:B-8-Power12V</pv_name>
+        <pv_name>D1-I2-HWCF:DAQ_NI5763-1-Power12V</pv_name>
         <pv_value />
         <rotation_angle>0.0</rotation_angle>
         <rules />
@@ -3381,7 +3381,7 @@ $(pv_value)</tooltip>
         <name>Text Update Template_4</name>
         <precision>0</precision>
         <precision_from_pv>true</precision_from_pv>
-        <pv_name>D1-I2-HWCF:B-8-Temperature_degC</pv_name>
+        <pv_name>D1-I2-HWCF:DAQ_NI5763-1-Temperature_degC</pv_name>
         <pv_value />
         <rotation_angle>0.0</rotation_angle>
         <rules />
@@ -3474,7 +3474,7 @@ $(pv_value)</tooltip>
         <name>Text Update Template_5</name>
         <precision>0</precision>
         <precision_from_pv>true</precision_from_pv>
-        <pv_name>D1-I2-HWCF:B-8-Expected_ID</pv_name>
+        <pv_name>D1-I2-HWCF:DAQ_NI5763-1-Expected_ID</pv_name>
         <pv_value />
         <rotation_angle>0.0</rotation_angle>
         <rules />
@@ -3567,7 +3567,7 @@ $(pv_value)</tooltip>
         <name>Text Update Template_6</name>
         <precision>0</precision>
         <precision_from_pv>true</precision_from_pv>
-        <pv_name>D1-I2-HWCF:B-8-Inserted_ID</pv_name>
+        <pv_name>D1-I2-HWCF:DAQ_NI5763-1-Inserted_ID</pv_name>
         <pv_value />
         <rotation_angle>0.0</rotation_angle>
         <rules />
@@ -3619,7 +3619,7 @@ $(pv_value)</tooltip>
         <name>Text Update Template_6</name>
         <precision>0</precision>
         <precision_from_pv>true</precision_from_pv>
-        <pv_name>D1-I2-HWCF:B-8-RawDataFIFO_Depth</pv_name>
+        <pv_name>D1-I2-HWCF:DAQ_NI5763-1-RawDataFIFO_Depth</pv_name>
         <pv_value />
         <rotation_angle>0.0</rotation_angle>
         <rules />
@@ -3712,7 +3712,7 @@ $(pv_value)</tooltip>
         <name>Text Update Template_1</name>
         <precision>0</precision>
         <precision_from_pv>true</precision_from_pv>
-        <pv_name>D1-I2-HWCF:B-8-RawDataFIFO_Depth</pv_name>
+        <pv_name>D1-I2-HWCF:DAQ_NI5763-1-RawDataFIFO_Depth</pv_name>
         <pv_value />
         <rotation_angle>0.0</rotation_angle>
         <rules />
@@ -3806,7 +3806,7 @@ Countrate Depth</text>
         <name>Text Update Template_6</name>
         <precision>0</precision>
         <precision_from_pv>true</precision_from_pv>
-        <pv_name>D1-I2-HWCF:B-8-RawDataFIFO_Depth</pv_name>
+        <pv_name>D1-I2-HWCF:DAQ_NI5763-1-RawDataFIFO_Depth</pv_name>
         <pv_value />
         <rotation_angle>0.0</rotation_angle>
         <rules />
@@ -4038,21 +4038,21 @@ Depth</text>
         <widget typeId="org.csstudio.opibuilder.widgets.MenuButton" version="1.0.0">
           <actions hook="false" hook_all="false">
             <action type="WRITE_PV">
-              <pv_name>D1-I2-HWCF:NDSDAN-0-StateMachine-setState</pv_name>
+              <pv_name>D1-I2-HWCF:DAQ_NI5763_DAN-1-StateMachine-setState</pv_name>
               <value>1</value>
               <timeout>1</timeout>
               <confirm_message></confirm_message>
               <description>OFF</description>
             </action>
             <action type="WRITE_PV">
-              <pv_name>D1-I2-HWCF:NDSDAN-0-StateMachine-setState</pv_name>
+              <pv_name>D1-I2-HWCF:DAQ_NI5763_DAN-1-StateMachine-setState</pv_name>
               <value>4</value>
               <timeout>1</timeout>
               <confirm_message></confirm_message>
               <description>ON</description>
             </action>
             <action type="WRITE_PV">
-              <pv_name>D1-I2-HWCF:NDSDAN-0-StateMachine-setState</pv_name>
+              <pv_name>D1-I2-HWCF:DAQ_NI5763_DAN-1-StateMachine-setState</pv_name>
               <value>7</value>
               <timeout>1</timeout>
               <confirm_message></confirm_message>
@@ -4082,7 +4082,7 @@ Depth</text>
           <height>35</height>
           <label>Menu</label>
           <name>Menu Button Template</name>
-          <pv_name>D1-I2-HWCF:NDSDAN-0-StateMachine-setState</pv_name>
+          <pv_name>D1-I2-HWCF:DAQ_NI5763_DAN-1-StateMachine-setState</pv_name>
           <pv_value />
           <rules />
           <scale_options>
@@ -4171,7 +4171,7 @@ $(pv_value)</tooltip>
           <name>Text Update Template</name>
           <precision>0</precision>
           <precision_from_pv>true</precision_from_pv>
-          <pv_name>D1-I2-HWCF:NDSDAN-0-StateMachine-getState</pv_name>
+          <pv_name>D1-I2-HWCF:DAQ_NI5763_DAN-1-StateMachine-getState</pv_name>
           <pv_value />
           <rotation_angle>0.0</rotation_angle>
           <rules />
@@ -4929,7 +4929,7 @@ $(pv_value)</tooltip>
       <page_increment>10.0</page_increment>
       <precision>0</precision>
       <precision_from_pv>false</precision_from_pv>
-      <pv_name>D1-I2-HWCF:B-8-FirstExpCoeff</pv_name>
+      <pv_name>D1-I2-HWCF:DAQ_NI5763-1-FirstExpCoeff</pv_name>
       <pv_value />
       <rules />
       <scale_options>
@@ -4984,7 +4984,7 @@ $(pv_value)</tooltip>
       <page_increment>10.0</page_increment>
       <precision>0</precision>
       <precision_from_pv>false</precision_from_pv>
-      <pv_name>D1-I2-HWCF:B-8-SecondExpCoeff</pv_name>
+      <pv_name>D1-I2-HWCF:DAQ_NI5763-1-SecondExpCoeff</pv_name>
       <pv_value />
       <rules />
       <scale_options>
@@ -5009,28 +5009,28 @@ $(pv_value)</tooltip>
     <widget typeId="org.csstudio.opibuilder.widgets.MenuButton" version="1.0.0">
       <actions hook="false" hook_all="false">
         <action type="WRITE_PV">
-          <pv_name>D1-I2-HWCF:B-8-Type</pv_name>
+          <pv_name>D1-I2-HWCF:DAQ_NI5763-1-Type</pv_name>
           <value>0</value>
           <timeout>1</timeout>
           <confirm_message></confirm_message>
           <description>Exponential</description>
         </action>
         <action type="WRITE_PV">
-          <pv_name>D1-I2-HWCF:B-8-Type</pv_name>
+          <pv_name>D1-I2-HWCF:DAQ_NI5763-1-Type</pv_name>
           <value>1</value>
           <timeout>1</timeout>
           <confirm_message></confirm_message>
           <description>Median window 15 points</description>
         </action>
         <action type="WRITE_PV">
-          <pv_name>D1-I2-HWCF:B-8-Type</pv_name>
+          <pv_name>D1-I2-HWCF:DAQ_NI5763-1-Type</pv_name>
           <value>2</value>
           <timeout>1</timeout>
           <confirm_message></confirm_message>
           <description>Median window 21 points</description>
         </action>
         <action type="WRITE_PV">
-          <pv_name>D1-I2-HWCF:B-8-Type</pv_name>
+          <pv_name>D1-I2-HWCF:DAQ_NI5763-1-Type</pv_name>
           <value>3</value>
           <timeout>1</timeout>
           <confirm_message></confirm_message>
@@ -5060,7 +5060,7 @@ $(pv_value)</tooltip>
       <height>32</height>
       <label>Menu</label>
       <name>Menu Button Template</name>
-      <pv_name>D1-I2-HWCF:B-8-Type</pv_name>
+      <pv_name>D1-I2-HWCF:DAQ_NI5763-1-Type</pv_name>
       <pv_value />
       <rules />
       <scale_options>

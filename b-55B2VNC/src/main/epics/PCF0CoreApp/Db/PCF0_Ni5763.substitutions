@@ -1,0 +1,16 @@
+# One NI5763 board and its DAN plugin. Index is global within BOARDTYPE.
+file "Ni5763_NDS_LabVIEW_Variables.template" {
+    pattern { CBS1, CBS2, BOARDTYPE, BOARDTYPEIDX }
+    { "D1", "I2", "DAQ_NI5763", "1" }
+}
+
+file "Ni5763_NDS_DataAcquisition.template" {
+    pattern { CBS1, CBS2, BOARDTYPE, BOARDTYPEIDX }
+    { "D1", "I2", "DAQ_NI5763", "1" }
+}
+
+file "nds3_StateMachine.template" {
+    pattern { CBS1, CBS2, BOARDTYPE, BOARDTYPEIDX, STATEMACHINE_PARENT, STATEMACHINE_NAME }
+    { "D1", "I2", "DAQ_NI5763", "1", "", "StateMachine" }
+    { "D1", "I2", "DAQ_NI5763_DAN", "1", "", "StateMachine" }
+}

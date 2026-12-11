@@ -1,0 +1,270 @@
+# Instance macros: CBS1, CBS2, BOARDTYPE, BOARDTYPEIDX.
+#File must be renamed
+#Variables description required
+
+#INDICATORS
+record(ai, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-Status") {
+    field(DESC, "Status")
+    field(DTYP, "asynInt32")
+    field(SCAN, "1 second")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)Status")
+    field(VAL, "0")
+}
+record(ai, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-DAQ_On") {
+    field(DESC, "Shows if Data Acquisition turned on")
+    field(DTYP, "asynInt32")
+    field(SCAN, "1 second")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)DAQ_On")
+}
+record(ai, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-Input_Valid") {
+    field(DESC, "Validness of data input")
+    field(DTYP, "asynInt32")
+    field(SCAN, "1 second")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)Input_Valid")
+}
+record(ai, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-ReadyForInput") {
+    field(DESC, "Shows if data is ready for input")
+    field(DTYP, "asynInt32")
+    field(SCAN, "1 second")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)ReadyForInput")
+}
+record(ai, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-EEPROMPowerEnabled") {
+    field(DESC, "Shows EEPROM state")
+    field(DTYP, "asynInt32")
+    field(SCAN, "1 second")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)EEPROMPowerEnabled")
+}
+record(ai, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-Expected_ID") {
+    field(DESC, "Expected I/O module ID")
+    field(DTYP, "asynInt64")
+    field(SCAN, "1 second")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)Expected_ID")
+}
+record(ai, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-Inserted_ID") {
+    field(DESC, "Actual I/O module ID")
+    field(DTYP, "asynInt64")
+    field(SCAN, "1 second")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)Inserted_ID")
+}
+record(ai, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-IOEnabled") {
+    field(DESC, "I/O module enabled")
+    field(DTYP, "asynInt32")
+    field(SCAN, "1 second")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)IOEnabled")
+}
+record(ai, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-PowerEnabled") {
+    field(DESC, "I/O module power enabled")
+    field(DTYP, "asynInt32")
+    field(SCAN, "1 second")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)PowerEnabled")
+}
+record(ai, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-PowerGood") {
+    field(DESC, "I/O module power good")
+    field(DTYP, "asynInt32")
+    field(SCAN, "1 second")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)PowerGood")
+}
+record(ai, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-Present") {
+    field(DESC, "I/O module present")
+    field(DTYP, "asynInt32")
+    field(SCAN, "1 second")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)Present")
+}
+record(ai, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-InitializationDone") {
+    field(DESC, "I/O module init done")
+    field(DTYP, "asynInt32")
+    field(SCAN, "1 second")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)InitializationDone")
+}
+record(ai, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-Clk100PLL_Unlocked") {
+    field(DESC, "Lock loss on PLL frequency of 100 MHz")
+    field(DTYP, "asynInt32")
+    field(SCAN, "1 second")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)Clk100PLL_Unlocked")
+}
+record(ai, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-Power3_3V") {
+    field(DESC, "Device power in 3.3V line")
+    field(DTYP, "asynFloat64")
+    field(SCAN, "1 second")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)Power3_3V")
+}
+record(ai, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-Power12V") {
+    field(DESC, "Device power in 12V line")
+    field(DTYP, "asynFloat64")
+    field(SCAN, "1 second")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)Power12V")
+}
+record(ai, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-Temperature_degC") {
+    field(DESC, "Device temperature")
+    field(DTYP, "asynInt32")
+    field(SCAN, "1 second")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)Temperature_degC")
+}
+
+record(ai, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-RawDataFIFO_Depth") {
+    field(DESC, "Actual depth of Raw data FIFO")
+    field(DTYP, "asynInt32")
+    field(SCAN, "I/O Intr")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)RawDataFIFO_Depth")
+}
+record(ai, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-FluctCountRate_Hz_FIFO_Depth") {
+    field(DESC, "Actual depth of FluctCountRate_Hz FIFO")
+    field(DTYP, "asynInt32")
+    field(SCAN, "I/O Intr")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)FluctCountRate_Hz_FIFO_Depth")
+}
+record(ai, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-PulseChainFIFO_Depth") {
+    field(DESC, "Actual depth of PulseChain FIFO")
+    field(DTYP, "asynInt32")
+    field(SCAN, "I/O Intr")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)PulseChainFIFO_Depth")
+}
+
+
+#CONFIGURE FIFO DEPTH
+record(ao, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-ConfigFIFO_Depth") {
+    field(DESC, "Set FIFO depth")
+    field(DTYP, "asynInt32")
+    field(SCAN, "Passive")
+    field(OUT, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)ConfigFIFO_Depth")
+    field(PINI, "YES")
+}
+
+#CONTROLS
+record(ao, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-Reseter") {
+    field(DESC, "Reset")
+    field(DTYP, "asynInt32")
+    field(SCAN, "Passive")
+    field(OUT, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)Reseter")
+    field(VAL, "0")
+}
+record(ao, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-EnableDAQ") {
+    field(DESC, "On/off Data Acquisition")
+    field(DTYP, "asynInt32")
+    field(SCAN, "Passive")
+    field(OUT, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)EnableDAQ")
+    field(PINI, "YES")
+}
+record(ao, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-FirstExpCoeff") {
+    field(DESC, "Set 1st exponential filter coefficient")
+    field(DTYP, "asynInt32")
+    field(SCAN, "Passive")
+    field(OUT, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)FirstExpCoeff")
+    field(PINI, "YES")
+}
+record(ao, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-SecondExpCoeff") {
+    field(DESC, "Set 2nd exponential filter coefficient")
+    field(DTYP, "asynInt32")
+    field(SCAN, "Passive")
+    field(OUT, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)SecondExpCoeff")
+    field(PINI, "YES")
+}
+record(mbbo, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-Type") {
+    field(DESC, "Set type of filtration")
+    field(DTYP, "asynInt32")
+    field(SCAN, "Passive")
+    field(OUT, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)Type")
+    field(ZRVL, 0)
+    field(ZRST, "Exponential")
+    field(ONVL, 1)
+    field(ONST, "Median window 15 points")
+    field(TWVL, 2)
+    field(TWST, "Median window 21 points")
+    field(THVL, 3)
+    field(THST, "Median window 27 points")
+    field(VAL, "0")
+    field(IVOA, "Set output to IVOV")
+    field(IVOV, "0")
+    field(PINI, "YES")
+}
+record(ao, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-CalibrationCoefficient") {
+    field(DESC, "Set calibration coefficient")
+    field(DTYP, "asynFloat64")
+    field(SCAN, "Passive")
+    field(OUT, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)CalibrationCoefficient")
+    field(PINI, "YES")
+}
+record(ao, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-Threshold") {
+    field(DESC, "Set threshold")
+    field(DTYP, "asynFloat64")
+    field(SCAN, "Passive")
+    field(OUT, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)Threshold")
+    field(PINI, "YES")
+}
+record(ao, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-SinglePulseMax") {
+    field(DESC, "Set maximum single pulses")
+    field(DTYP, "asynInt32")
+    field(SCAN, "Passive")
+    field(OUT, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)SinglePulseMax")
+    field(PINI, "YES")
+}
+record(ao, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-SinglePulseMin") {
+    field(DESC, "Set minimum single pulses")
+    field(DTYP, "asynInt32")
+    field(SCAN, "Passive")
+    field(OUT, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)SinglePulseMin")
+    field(PINI, "YES")
+}
+record(ao, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-TotalPulseMin") {
+    field(DESC, "Set minimum total pulses")
+    field(DTYP, "asynInt32")
+    field(SCAN, "Passive")
+    field(OUT, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)TotalPulseMin")
+    field(PINI, "YES")
+}
+
+#FIFO PVs
+record(ai, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-FluctCountRate_Hz") {
+    field(DESC, "Fluctuation count rate")
+    field(DTYP, "asynFloat64")
+    field(SCAN, "I/O Intr")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)FluctCountRate_Hz")
+    field(PINI, "YES")
+}
+
+record(ai, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-SinglePules") {
+    field(DESC, "Single pulses")
+    field(DTYP, "asynInt64")
+    field(SCAN, "I/O Intr")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)SinglePules")
+    field(PINI, "YES")
+}
+record(ai, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-SingleRate") {
+    field(DESC, "Single rate")
+    field(DTYP, "asynFloat64")
+    field(SCAN, "I/O Intr")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)SingleRate")
+    field(PINI, "YES")
+}
+record(ai, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-TotalPulses") {
+    field(DESC, "Total pulses")
+    field(DTYP, "asynInt64")
+    field(SCAN, "I/O Intr")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)TotalPulses")
+    field(PINI, "YES")
+}
+record(ai, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-TotalRate") {
+    field(DESC, "Total rate")
+    field(DTYP, "asynFloat64")
+    field(SCAN, "I/O Intr")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)TotalRate")
+    field(PINI, "YES")
+}
+record(waveform, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-SingleRateData") {
+    field(DESC, "Single rate PV for display on graph")
+    field(DTYP, "asynFloat64ArrayIn")
+    field(FTVL, "DOUBLE")
+    field(NELM, "320")
+    field(SCAN, "I/O Intr")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)SingleRateData")
+    field(PINI, "YES")
+}
+record(waveform, "$(CBS1)-$(CBS2)-HWCF:$(BOARDTYPE)-$(BOARDTYPEIDX)-TotalRateData") {
+    field(DESC, "Total rate PV for display on graph")
+    field(DTYP, "asynFloat64ArrayIn")
+    field(FTVL, "DOUBLE")
+    field(NELM, "320")
+    field(SCAN, "I/O Intr")
+    field(INP, "@asyn($(BOARDTYPE)-$(BOARDTYPEIDX),0)TotalRateData")
+    field(PINI, "YES")
+}

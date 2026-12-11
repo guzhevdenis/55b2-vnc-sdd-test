@@ -11,7 +11,8 @@ include $(TOP)/configure/CONFIG
 # Create and install (or just install)
 # databases, templates, substitutions like this
 
-DB += 
+DB += Ni5763_NDS_LabVIEW_Variables.template
+DB += Ni5763_NDS_DataAcquisition.template
 
 # Automagically install .proto files
 DB += $(notdir $(wildcard ../*.proto))

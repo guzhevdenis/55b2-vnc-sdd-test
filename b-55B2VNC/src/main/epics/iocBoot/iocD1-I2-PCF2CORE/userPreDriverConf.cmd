@@ -14,4 +14,12 @@ ndsCreateDevice(DanDataGenerator, G-0, "INIT=YES")
 
 #nds subscribe DAN-0-buffer G-0-DataAcquisitionNode-Data
 
+# NI5763 board and its matching DAN publisher; identity matches PCF2_Ni5763.substitutions.
+epicsEnvSet("BOARDTYPE", "DAQ_NI5763")
+epicsEnvSet("BOARDTYPEIDX", "3")
+ndsLoadDriver $(PWD)/../c++/nds3-ni5763/target/lib/libnds3-Ni5763.so
+ndsCreateDevice(Ni5763, "$(BOARDTYPE)-$(BOARDTYPEIDX)")
+ndsLoadDriver $(PWD)/../c++/DANDrivers/nds-dan-plugin/lib/libnds3-dev-nds-dan-plugin.so
+ndsCreateDevice(PluginNDSDAN, "$(BOARDTYPE)_DAN-$(BOARDTYPEIDX)", "DAN_PLUGIN_XML=../resources/ni5763-$(BOARDTYPEIDX)-nds-dan-metadata.xml", "DAN=YES")
+
 #- End-of-file marker - do not delete or add lines below!

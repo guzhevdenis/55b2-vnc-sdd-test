@@ -35,7 +35,7 @@ Add the following to your `userPreDriverConf.cmd`:
 
 ```bash
 ndsLoadDriver $(PWD)/../c++/DANDrivers/nds-dan-plugin/lib/libnds3-dev-nds-dan-plugin.so
-ndsCreateDevice(PluginNDSDAN, "NDSDAN-0", "DAN_PLUGIN_XML=../resources/ni5763-nds-dan-metadata.xml", "DAN=YES")
+ndsCreateDevice(PluginNDSDAN, "DAQ_NI5763_DAN-1", "DAN_PLUGIN_XML=../resources/ni5763-1-nds-dan-metadata.xml", "DAN=YES")
 
 ```
 
@@ -43,9 +43,9 @@ In `../resources/ni5763-dan-config.xml` value `nelm` must be equal to FIFO size.
 
 ## Driver Structure (Nodes and Process Variables)
 
-The driver exposes a single **Port** (root node) named by the device instance (e.g. `NDSDAN-0`). Under it are one **StateMachine** node, one **DAN** node and a set of root-level Process Variables.
+The driver exposes a single **Port** (root node) named by the device instance (e.g. `DAQ_NI5763_DAN-1`). Under it are one **StateMachine** node, one **DAN** node and a set of root-level Process Variables.
 
-Full PV path format: `{DeviceName}-{NodeName}-{PVName}` for State Machine (e.g. `NDSDAN-0-StateMachine-setState-getState`).
+Full PV path format: `{DeviceName}-{NodeName}-{PVName}` for State Machine (e.g. `DAQ_NI5763_DAN-1-StateMachine-setState-getState`).
 
 ---
 

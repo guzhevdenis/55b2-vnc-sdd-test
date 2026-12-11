@@ -27,4 +27,8 @@ dbLoadRecords("PCF3-D1-I2-SYSM-iocD1-I2-PCF3CORE.db")
 # Nds3Receiver driver - receives CountRate from PCF4CORE sender
 dbLoadRecords("Nds3Receiver.db", "PREFIX=PCF3-D1-I2-B2A0,DEVICE=B-6,SOURCE=PCF4-D1-I2-B2A0-CountRate")
 
+# NI5763 records and board/plugin state machines.
+epicsEnvSet("EPICS_DB_INCLUDE_PATH", ".:$(TOP)/db:$(EPICS_BASE)/db")
+dbLoadTemplate("PCF3_Ni5763.substitutions")
+
 #- End-of-file marker - do not delete or add lines below!

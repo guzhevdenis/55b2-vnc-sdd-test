@@ -22,4 +22,8 @@ dbLoadRecords("Oscil_NDS_SDN.db")
 dbLoadTemplate("Oscil_NDS_StateMachine.substitutions")
 dbLoadTemplate("Oscil_NDS_DANCP.substitutions")
 
+# NI5763 records and board/plugin state machines.
+epicsEnvSet("EPICS_DB_INCLUDE_PATH", ".:$(TOP)/db:$(EPICS_BASE)/db")
+dbLoadTemplate("PCF5_Ni5763.substitutions")
+
 #- End-of-file marker - do not delete or add lines below!

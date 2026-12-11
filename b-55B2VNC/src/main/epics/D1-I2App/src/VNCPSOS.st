@@ -36,12 +36,12 @@ short abortSt;					assign	abortSt 				to "D1-I2:ABORT-STATUS";
 short faultSt;					assign	faultSt 				to "D1-I2:FAULT-STATUS";
 
 short devicesSTMs[STM_NUM];		assign devicesSTMs				to {"D1-I2-HWCF:B-7-StateMachine-setState", "D1-I2-HWCF:SDN-0-StateMachine-setState",
-																		"D1-I2-HWCF:DAN-1-StateMachine-setState", "D1-I2-HWCF:B-8-StateMachine-setState",
-																		"D1-I2-HWCF:DAN-Ni5763-StateMachine-setState"};	monitor devicesSTMs;
+																		"D1-I2-HWCF:DAN-1-StateMachine-setState", "D1-I2-HWCF:DAQ_NI5763-1-StateMachine-setState",
+																		"D1-I2-HWCF:DAQ_NI5763_DAN-1-StateMachine-setState"};	monitor devicesSTMs;
 
 short devicesGetState[STM_NUM];	assign devicesGetState			to {"D1-I2-HWCF:B-7-StateMachine-getState", "D1-I2-HWCF:SDN-0-StateMachine-getState",
-																	"D1-I2-HWCF:DAN-1-StateMachine-getState", "D1-I2-HWCF:B-8-StateMachine-getState",
-																	"D1-I2-HWCF:DAN-Ni5763-StateMachine-getState"};	monitor devicesGetState;
+																	"D1-I2-HWCF:DAN-1-StateMachine-getState", "D1-I2-HWCF:DAQ_NI5763-1-StateMachine-getState",
+																	"D1-I2-HWCF:DAQ_NI5763_DAN-1-StateMachine-getState"};	monitor devicesGetState;
 
 
 short masterSetState;			assign	masterSetState			to "D1-I2-MasterStateMachine-setState";				monitor masterSetState;

@@ -10,7 +10,6 @@ include $(TOP)/configure/CONFIG
 #----------------------------------------------------
 # Create and install (or just install) into <top>/db
 # databases, templates, substitutions like this
-DB += Ni5763_NDS_LabVIEW_Variables.db
 DB += PCF0-D1-I2-B2B0-NDS.db
 DB += PCF0-D1-I2-B2B0-DAQ-ADC-iocD1-I2-PCF0CORE.db
 DB += PCF0-D1-I2-B2B0-DAQ-PPC-iocD1-I2-PCF0CORE.db

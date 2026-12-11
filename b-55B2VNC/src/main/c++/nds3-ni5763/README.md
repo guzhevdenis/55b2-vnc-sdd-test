@@ -36,7 +36,7 @@ Add the following to your `userPreDriverConf.cmd`:
 
 ```bash
 ndsLoadDriver $(PWD)/../c++/nds3-ni5763/target/lib/libnds3-Ni5763.so
-ndsCreateDevice Ni5763 B-8
+ndsCreateDevice Ni5763 DAQ_NI5763-1
 ```
 
 ### Device Initialization
@@ -45,7 +45,7 @@ The device can be initialized in a single state:
 
 ```bash
 # Start in OFF state (default)
-ndsCreateDevice Ni5763 B-8
+ndsCreateDevice Ni5763 DAQ_NI5763-1
 ```
 
 ### Configuring FIFO depth
@@ -54,9 +54,9 @@ FIFO depth should be configured before switching on the State Machine. If its no
 
 ## Driver Structure (Nodes and Process Variables)
 
-The driver exposes a single **Port** (root node) named by the device instance (e.g. `B-8`). Under it are one **StateMachine** node, one **DataAcquisitionNode**, and a set of root-level Process Variables.
+The driver exposes a single **Port** (root node) named by the device instance (e.g. `DAQ_NI5763-1`). Under it are one **StateMachine** node, one **DataAcquisitionNode**, and a set of root-level Process Variables.
 
-Full PV path format: `{DeviceName}-{NodeName}-{PVName}` (e.g. `B-8-StateMachine-getState`, `B-8-DataAcquisitionNode_FissCh-Data`).
+Full PV path format: `{DeviceName}-{NodeName}-{PVName}` (e.g. `DAQ_NI5763-1-StateMachine-getState`, `DAQ_NI5763-1-DataAcquisitionNode_FissCh-Data`).
 
 ---
 

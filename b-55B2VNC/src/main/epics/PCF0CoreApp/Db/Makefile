@@ -10,8 +10,6 @@ include $(TOP)/configure/CONFIG
 #----------------------------------------------------
 # Create and install (or just install)
 # databases, templates, substitutions like this
-DB+=Ni5763_NDS_DataAcquisition.db
-DB+=Ni5763_NDS_DAN_Plugin.substitutions
 DB+=DataAcquisition.substitutions
 DB+=StateMachine.substitutions
 DB+=nisyncDevice6683H-basic.substitutions
@@ -21,6 +19,9 @@ DB+=nisync_Firmware.template
 DB+=nisync_Terminal.template
 DB+=nisync_Timing.template
 DB+=nisync_Routing.template
+# Install instance substitutions for dbLoadTemplate at IOC startup.
+DB += PCF0_Ni5763.substitutions
+
 # Automagically install .proto files
 DB += $(notdir $(wildcard ../*.proto))
 

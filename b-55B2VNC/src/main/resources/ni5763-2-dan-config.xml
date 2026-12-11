@@ -3,11 +3,11 @@
 <danApi>
 	<version>1.0</version>
 	<ICprogram name="nds-dan-plugin-ni5763">
-		<source name="PluginNi5763">
+		<source name="D1-I2-DAQ_NI5763-2">
 			<itemDanType>danInt16</itemDanType>
 			<maxTransferRate>800000000</maxTransferRate>
 			<deviceInfo>
-				<deviceName>DeviceNDSDANCP</deviceName>
+				<deviceName>DAQ_NI5763_DAN-2</deviceName>
 				<deviceVersion>v1.0</deviceVersion>
 				<operationalMode>0</operationalMode>
 				<manufactureCode>NI5763</manufactureCode>
