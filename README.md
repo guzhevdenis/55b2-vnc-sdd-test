@@ -5,11 +5,10 @@
 The software project for VNC Data Acquisition system.
 The project configuration was initially created using the Self Description Data (SDD) Editor tool, which defines the overall system architecture — including the number and type of Plant Controllers Fast (PCFs), PLCs, Data Acquisition Boards, and other components.
 
-The complete I&C project structure is contained in the b-55B2VNC directory.
+The complete SDD-I&C project is under the b-55B2VNC directory.
 
-In SDD-xmls the configuration files (variables, component definition, additional device description files) are located. It is used during SDD project generation.
-
-In SDN_VNC_Publisher_Subscriber test project for SDN interface. 
+In SDD-xmls folder the configuration files (variables, component definition, additional device description files) are located.
+It can be used during SDD project generation.
 
 The main software elements include:
 
@@ -22,39 +21,32 @@ b-55B2VNC/src/main/c++.
 - The SNL program that manages and controls the state transitions defined in PSOS is located in
 b-55B2VNC/src/main/epics/D1-I2App/src/.
 
-- HMI screens developed with HMI Guideline for Diagnostic I&C systems (9X7BNF) in b-55B2VNC/src/main/boy/mimics and navigation files to these screens in b-55B2VNC/src/main/boy/navigation. (The HMIs has been tested with PCF0CORE IOC).
-
-
-Now only 5 EPICS IOCs are used.
-
-D1-I2-PCF0CORE - is for data processing from LabVIEW Projects. It uses NDS-drivers nds3-ni5772 (for fpga boards) and nds3-dev-nisync (for 6683h).
-D1-I2-PCF1CORE - is for test purposes of plasma parameter calculation with 2 NDS-drivers and integration of machine learning model.
-D1-I2-PCF2CORE - is for DAN API test purposes.
-D1-I2-PCF3CORE - is for Data Receiver NDS-Driver from another PCF. / test purposes 
-D1-I2-PCF4CORE - is for Data Sender NDS-Driver to another PCF . / test purposes
-D1-I2-PCF5CORE - is for displaying oscilloscope data from LabVIEW Project. It uses NDS-driver nds-oscilloscope and nds-dan driver. 
+- HMI screens developed with HMI Guideline for Diagnostic I&C systems (9Xgit7BNF) in b-55B2VNC/src/main/boy/mimics and navigation files to these screens in b-55B2VNC/src/main/boy/navigation.
+ (The HMIs has been tested with PCF0CORE IOC).
 
 
 ## Visuals
-The scheme of High-Level Architecture is presented in VNC_IOCs_Location.PNG. The scheme of low level architecture is presented in FastController_softwareArchitecture.png.
+The scheme of General Data Flow of the diagnostic system is 55B2SoftwareDataFlowHighLevel.PNG.
+The scheme of I&C Software Deployment is 55B2SoftwareDeployment.PNG
+The scheme of Software Modules is 55B2SoftwareModules.PNG 
 
 ## Installation
 The project is designed for CODAC Core System version 7.2.1.
 This version already includes support for NDSv3 and National Instruments Linux Drivers, which are required for integration with the NI hardware used in this system.
 
-No additional setup is needed beyond the standard CODAC Core System environment.
+nds-sdn and nds-dan packages should be installed. 
 
 ## Usage
 
 To run the basic IOC, navigate to the project directory:
 ```bash
-mvn run -Dioc=PCF0CORE 
+mvn run -Dioc=iocD1-I2-PCF0CORE 
 ```
 To stop the IOC, either use the IOC shell:
 exit or from another terminal session:
 
 ```bash
- mvn stop -Dioc=PCF0CORe
+ mvn stop -Dioc=iocD1-I2-PCF0CORE
  ```
 To run the full project:
 
@@ -62,7 +54,7 @@ To run the full project:
 mvn run
 ```
 
-
+ ## SDD-Editor project configuration
 To create or load this project in the SDD Editor, use the XML configuration files located in the SDD-xmls directory.
 Before doing so, make sure that the National Instruments PXIe-7976R FPGA board with the NI-5772 ADC module, 
 as well as the NI-5763 board, are properly registered in the SDD hardware database.
@@ -131,18 +123,10 @@ caput D1-I2:POWEROFF-CMD 1
 
 ## Roadmap
 
-- Integration of SDN developed support is needed. 
-
-- Testing of Synchronous Databus Network (SDN) and Data Archiving Network (DAN) APIs.
-Validate the system’s communication and data flow through SDN and DAN interfaces to ensure correct 
-synchronization, data integrity, and compatibility with CODAC Core System services.
-
-- Integration of developed software for Cubicle Monitoring and PLC application 
-for power control modules. 
-
 ## Authors and acknowledgment
 Denis Guzhev
 Danila Avdushkin 
+Alexandr Chernikov
 
 ## License
 This project is developed within the framework 
