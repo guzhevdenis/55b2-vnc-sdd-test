@@ -17,6 +17,8 @@ DB += my_nds3_DataAcquisition.template
 # Install instance substitutions for dbLoadTemplate at IOC startup.
 DB += PCF2_Ni5763.substitutions
 
+DB += PCF2_Ni7976.substitutions
+
 # Automagically install .proto files
 DB += $(notdir $(wildcard ../*.proto))
 

@@ -22,6 +22,8 @@ DB+=nisync_Routing.template
 # Install instance substitutions for dbLoadTemplate at IOC startup.
 DB += PCF0_Ni5763.substitutions
 
+DB += PCF0_Ni7976.substitutions
+
 # Automagically install .proto files
 DB += $(notdir $(wildcard ../*.proto))
 

@@ -4,5 +4,4 @@
 
 ## Start any sequence programs
 #seq sncxxx,"user=codac-devHost"
-seq VNCPSOS
 #- End-of-file marker - do not delete or add lines below!

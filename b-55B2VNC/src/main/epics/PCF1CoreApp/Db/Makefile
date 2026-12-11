@@ -15,6 +15,8 @@ include $(TOP)/configure/CONFIG
 # Install instance substitutions for dbLoadTemplate at IOC startup.
 DB += PCF1_Ni5763.substitutions
 
+DB += PCF1_Ni7976.substitutions
+
 # Automagically install .proto files
 DB += $(notdir $(wildcard ../*.proto))
 

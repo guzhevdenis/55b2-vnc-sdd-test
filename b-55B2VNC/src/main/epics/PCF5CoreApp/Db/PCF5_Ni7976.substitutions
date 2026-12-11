@@ -1,0 +1,20 @@
+# Two NI7976 boards and their DAN plugins; global indices per board type.
+file "Ni7976_NDS_LabVIEW_Variables.template" {
+    pattern { CBS1, CBS2, BOARDTYPE, BOARDTYPEIDX }
+    { "D1", "I2", "DAQ_NI7976", "11" }
+    { "D1", "I2", "DAQ_NI7976", "12" }
+}
+
+file "Ni7976_NDS_DataAcquisition.template" {
+    pattern { CBS1, CBS2, BOARDTYPE, BOARDTYPEIDX }
+    { "D1", "I2", "DAQ_NI7976", "11" }
+    { "D1", "I2", "DAQ_NI7976", "12" }
+}
+
+file "nds3_StateMachine.template" {
+    pattern { CBS1, CBS2, BOARDTYPE, BOARDTYPEIDX, STATEMACHINE_PARENT, STATEMACHINE_NAME }
+    { "D1", "I2", "DAQ_NI7976", "11", "", "StateMachine" }
+    { "D1", "I2", "DAQ_NI7976_DAN", "11", "", "StateMachine" }
+    { "D1", "I2", "DAQ_NI7976", "12", "", "StateMachine" }
+    { "D1", "I2", "DAQ_NI7976_DAN", "12", "", "StateMachine" }
+}

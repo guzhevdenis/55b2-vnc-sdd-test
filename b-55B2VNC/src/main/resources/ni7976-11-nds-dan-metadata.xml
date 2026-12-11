@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nds-dan-device>
+	<nds-dan method="copy" id="0">
+		<sourceName>D1-I2-DAQ_NI7976-11</sourceName>
+		<ICProgram>nds-dan-plugin-ni7976</ICProgram>
+		<!-- Test rate matches the driver initializer; set the actual acquisition rate before operation. -->
+		<samplingRate>10</samplingRate>
+		<numBlocks>8</numBlocks>
+		<danType>int16</danType>
+		<xml>../resources/ni7976-11-dan-config.xml</xml>
+		<nds-pv name="DAQ_NI7976-11-DataAcquisitionNode-Data" type="int16A" nelm="800000"/>
+		<attribute name="attrInt16A" nds-pv="DAQ_NI7976-11-DataAcquisitionNode-Data" pv-type="int16A"/>
+	</nds-dan>
+</nds-dan-device>

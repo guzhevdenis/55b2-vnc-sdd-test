@@ -27,17 +27,30 @@ def validate():
         board = f"DAQ_NI5763-{n + 1}"
         plugin = f"DAQ_NI5763_DAN-{n + 1}"
         startup = read(boot / "userPreDriverConf.cmd")
-        env = dict(re.findall(r'epicsEnvSet\("(\w+)",\s*"([^"]*)"\)', startup))
-        assert env["BOARDTYPE"] == "DAQ_NI5763", boot
-        assert env["BOARDTYPEIDX"] == identity["BOARDTYPEIDX"], boot
-        startup = expand(startup.replace("$(PWD)", "."), env)
+        env = {"TOP": str(EPICS), "PWD": str(EPICS)}
+        commands = []
+        for line in startup.splitlines():
+            if not line.strip() or line.lstrip().startswith("#"):
+                continue
+            line = expand(line, env)
+            assignment = re.fullmatch(r'epicsEnvSet\("(\w+)",\s*"([^"]*)"\)', line)
+            if assignment:
+                env[assignment[1]] = assignment[2]
+            else:
+                commands.append(line)
+        startup = "\n".join(commands)
         assert startup.count(f'ndsCreateDevice(Ni5763, "{board}")') == 1, boot
         assert startup.count(f'ndsCreateDevice(PluginNDSDAN, "{plugin}"') == 1, boot
+        assert len(re.findall(r"^ndsCreateDevice", startup, re.M)) == 6, boot
+        assert len(re.findall(r"^ndsLoadDriver", startup, re.M)) == 3, boot
+        assert not re.search(r"^nds subscribe", startup, re.M), boot
         subst_name = f"PCF{n}_Ni5763.substitutions"
         makefile = read(app / "Makefile")
         assert f"DB += {subst_name}" in makefile
         assert f"DB += PCF{n}_Ni5763.db" not in makefile
         assert f'dbLoadTemplate("{subst_name}")' in read(boot / "dbToLoad.cmd")
+        loads = re.findall(r'^dbLoad(?:Records|Template)\("([^"]+)"', read(boot / "dbToLoad.cmd"), re.M)
+        assert loads == [f"PCF{n}-D1-I2-SYSM-iocD1-I2-PCF{n}CORE.db", subst_name, f"PCF{n}_Ni7976.substitutions"], boot
         subst = read(app / subst_name)
         blocks = re.findall(r'file "([^"]+)"\s*\{\s*pattern\s*\{([^}]+)\}((?:\s*\{[^}]*\})+)\s*\}', subst)
         assert len(blocks) == 3, subst_name
@@ -79,6 +92,7 @@ def validate():
     psh = EPICS / "iocBoot/iocD1-I2-PSH0CORE"
     assert "ndsCreateDevice(Ni5763" not in read(psh / "userPreDriverConf.cmd")
     assert "Ni5763" not in read(psh / "dbToLoad.cmd")
+    assert not re.search(r"^seq\s+VNCPSOS", read(psh / "seqToLoad.cmd"), re.M)
     print(f"OK: 6 boards, 6 matched DAN sources, {record_count} unique template records; PSH has no board.")
     print("CODAC StateMachine template expansion and hardware startup require the target environment.")
 

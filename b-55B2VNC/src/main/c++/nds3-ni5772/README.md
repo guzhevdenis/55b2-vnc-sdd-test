@@ -34,6 +34,16 @@ The build process will create the shared library:
 
 ## Usage
 
+The PCF CORE IOCs configure this driver as `DAQ_NI7976`, with two instances
+per IOC and global indices 1 through 12. See
+[NI7976 IOC configuration](../../epics/NI7976_INSTANCES.md).
+
+Each instance accepts `RESOURCE` (NI-RIO device, default `RIO0`) and `BITFILE`
+(default `./../bitfile/NiFpga_exp_test_FIC.lvbitx`). The configured bitfile must
+match the compiled `NiFpga_exp_test_FIC` signature and register bindings.
+IOC startup passes an explicit bitfile path and resource for each instance.
+The current IOC resource values are temporary `RIO0` placeholders.
+
 ### Loading the Driver in EPICS IOC
 
 Add the following to your `userPreDriverConf.cmd`:

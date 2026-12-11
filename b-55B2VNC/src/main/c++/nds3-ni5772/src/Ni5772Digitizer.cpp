@@ -28,7 +28,6 @@ Ni5772Digitizer::Ni5772Digitizer(nds::Factory& factory,
   if (m_DeviceMap.find(deviceName) != m_DeviceMap.end()) {
     throw std::logic_error(
         "Device with the same name already allocated. This should not happen");
-    m_DeviceMap[deviceName] = this;
   }
 
   /*Creation of a port-node to communicate with control system*/
@@ -63,10 +62,19 @@ Ni5772Digitizer::Ni5772Digitizer(nds::Factory& factory,
     }
   }
 
-  NiFpga_MergeStatus(&status,
-                     NiFpga_Open("./../bitfile/NiFpga_exp_test_FIC.lvbitx",
-                                 NiFpga_exp_test_FIC_Signature, "RIO0", 0,
-                                 &session));  
+  // Select hardware independently of the logical NDS instance name.
+  const auto resourceParam = parameters.find("RESOURCE");
+  const std::string resource = resourceParam == parameters.end()
+      ? "RIO0" : resourceParam->second;
+  const auto bitfileParam = parameters.find("BITFILE");
+  const std::string bitfile = bitfileParam == parameters.end()
+      ? "./../bitfile/NiFpga_exp_test_FIC.lvbitx" : bitfileParam->second;
+  status = NiFpga_Open(bitfile.c_str(), NiFpga_exp_test_FIC_Signature,
+                       resource.c_str(), 0, &session);
+  if (NiFpga_IsError(status)) {
+    throw std::runtime_error(deviceName + ": cannot open " + resource +
+                             " (NiFpga status " + std::to_string(status) + ")");
+  }
 
   /*FPGA Boolean Indicators*/
   nds::PVBaseIn Clock100PLLUnlocked_m =
@@ -385,6 +393,7 @@ Ni5772Digitizer::Ni5772Digitizer(nds::Factory& factory,
 
   /*initialization of port*/
   rootNode.initialize(this, factory);
+  m_DeviceMap[deviceName] = this;
   
 }
 
@@ -429,7 +438,6 @@ void* Ni5772Digitizer::allocateDevice(
 /*Deallocation function*/
 void Ni5772Digitizer::deallocateDevice(void* DeviceName) {
   // free the allocated memory
-  m_DeviceMap.erase(((Ni5772Digitizer*)DeviceName)->m_name);
   delete (Ni5772Digitizer*)DeviceName;
 }
 

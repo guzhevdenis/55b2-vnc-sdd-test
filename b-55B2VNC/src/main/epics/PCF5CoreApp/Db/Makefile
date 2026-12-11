@@ -26,6 +26,8 @@ DB += Oscil_NDS_SDN.db
 # Install instance substitutions for dbLoadTemplate at IOC startup.
 DB += PCF5_Ni5763.substitutions
 
+DB += PCF5_Ni7976.substitutions
+
 # Automagically install .proto files
 DB += $(notdir $(wildcard ../*.proto))
 
